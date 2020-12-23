@@ -10,8 +10,8 @@ Features:
 * Works with genuine Dual-Shock and Dual-Shock 2 controllers (not tested with 3rd party ones).
 * Hardware very simple to build - all the hard stuff is done in software.
 
-[[Motivation]]
-[[Building the Adaptor]]
-[[Usage Instructions]]
-[[Possible Improvements for Future Versions]]
-[[N64 Protocol]]
+[[Motivation]]<br/>
+[[Building the Adaptor]]<br/>
+[[Usage Instructions]]<br/>
+[[Possible Improvements for Future Versions]]<br/>
+[[N64 Protocol]]<br/>
