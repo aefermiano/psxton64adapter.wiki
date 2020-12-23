@@ -12,7 +12,7 @@ This wiki contains all the information - binary, schematics, source code and ins
 
 ## Pages:
 
-[[Motivation]]<br/>
+[[Motivation for this Project]]<br/>
 [[Building the Adaptor]]<br/>
 [[Usage Instructions]]<br/>
 [[Possible Improvements for Future Versions]]<br/>
