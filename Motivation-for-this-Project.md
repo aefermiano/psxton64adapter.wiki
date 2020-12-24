@@ -4,7 +4,8 @@ It also featured an optical movement detection instead of the potentiometers use
 
 However, N64 analog stick has a severe problem (not related with the detection method): it won't last long. All the analog mechanism is built with fragile plastic, and the friction during the usage will eventually make the pieces wear down. Here are some pictures, courtesy of George Tremoulis (taken from [this article](https://levelskip.com/consoles/controller-for-n64)):
 
-<TO ADD PICTURES>
+![](https://raw.githubusercontent.com/wiki/aefermiano/psxton64adapter/n64damaged1.jpg)
+![](https://raw.githubusercontent.com/wiki/aefermiano/psxton64adapter/n64damaged2.jpg)
 
 The problem of these damaged analog sets are: increase of deadzone, decrease of controller maximum range and analog sticks harder to move. With the use, the controller will eventually become unusable.
 
@@ -18,4 +19,4 @@ Well, I like retrogaming so I bought a Nintendo 64 for my collection. The contro
 
 Since I was out of great options, I decided to create my own.
 
-**2020 Update: **You can nowadays find decent replacement parts for your controller (I got 10 sets or something myself), so this project is not as useful as it used to be in 2012 :)
+**2020 Update:** You can nowadays find decent replacement parts for your controller (I got 10 sets or something myself), so this project is not as useful as it used to be in 2012 :)
