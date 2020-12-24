@@ -16,4 +16,5 @@ This wiki contains all the information - binary, schematics, source code and ins
 [[Building the Adaptor]]<br/>
 [[Usage Instructions]]<br/>
 [[FAQ]]<br/>
+[[References Used For This Project]]<br/>
 [[N64 Protocol]]<br/>
